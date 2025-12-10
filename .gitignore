@@ -1,0 +1,65 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+.env
+.venv/
+env/
+venv/
+*.env
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# System / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Model artifacts
+*.h5
+*.hdf5
+*.pkl
+*.pt
+*.pth
+*.onnx
+*.joblib
+
+# Logs and outputs
+logs/
+*.log
+*.out
+*.err
+
+# Large datasets
+data/
+datasets/
+*.csv
+*.tsv
+*.parquet
+*.zip
+*.gz
+*.tar
+*.npy
+*.npz
+
+# Build outputs
+build/
+dist/
+*.egg-info/
+
+# Temporary experiment folders
+runs/
+outputs/
+checkpoints/
+
+# Secrets or config files
+*.key
+*.pem
+*.json
+config.yaml
+secret.yaml
